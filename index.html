@@ -11,206 +11,255 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
 
     <!-- enlace hoja de estilos -->
-    <link href="./output.css" rel="stylesheet">
+    <link href="./src/output.css" rel="stylesheet">
 </head>
-<body>
-    <header>
-        <span>
-            <img src="./img/Logo.svg" alt="">
-        </span>
-        <nav>
-            <ul>
-                <li>Home</li>
-                <li>Service</li>
-                <li>Feature</li>
-                <li>Product</li>
-                <li>Testimonial</li>
-                <li>FAQ</li>
-            </ul>
-        </nav>
-        <span>
-            <ul>
-                <li>Login</li>
-                <li>Sing up</li>
-            </ul>
-        </span>
+<body class="min-h-screen bg-white font-body text-d-grey antialiased">
+    <header class="bg-silver/80 backdrop-blur-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="flex shrink-0 items-center h-20 w-auto">
+                <img src="./img/Logo.svg" alt="Logo Nexcent">
+            </a>
+            <nav class="hidden lg:block">
+                <ul class="flex gap-12 items-center text-base font-medium text-gray">
+                    <li><a href="#" class="hover:text-primary cursor-pointer transition-colors">Home</a></li>
+                    <li><a href="#" class="hover:text-primary cursor-pointer transition-colors">Service</a></li>
+                    <li><a href="#" class="hover:text-primary cursor-pointer transition-colors">Feature</a></li>
+                    <li><a href="#" class="hover:text-primary cursor-pointer transition-colors">Product</a></li>
+                    <li><a href="#" class="hover:text-primary cursor-pointer transition-colors">Testimonial</a></li>
+                    <li><a href="#" class="hover:text-primary cursor-pointer transition-colors">FAQ</a></li>
+                </ul>
+            </nav>
+            <div >
+                <ul class="flex items-center gap-4 shrink-0">
+                    <li><a href="#" class="text-primary font-medium px-4 py-4 hover:text-secondary cursor-pointer transition-colors">Login</a></li>
+                    <li><a href="#" class="bg-primary text-white font-medium px-5 py-2.5 rounded-md hover:bg-secondary transition-colors">Sign up</a></li>
+                </ul>
+            </div>
+        </div>
     </header>
     <main>
-        <section>
-            <div>
-                <h1>Lessons and insights <span>from 8 years</span></h1>
-                <p>Where to grow your business as a photographer: site or social media?</p>
-            </div>
-            <div>
-                <img src="./img/Hero.svg" alt="Persona analizando datos en su computador">
-            </div>
-        </section>
-        <section>
-            <div>
-                <h2>Our Clients</h2>
-                <p>We have been working with some Fortune 500+ clients</p>  
-            </div>
-            <div>
-                <img src="./img/ourClientes1.svg" alt="cliente 1">
-                <img src="./img/ourClientes2.svg" alt="cliente 2">
-                <img src="./img/ourClientes3.svg" alt="cliente 3">
-                <img src="./img/ourClientes4.svg" alt="cliente 4">
-                <img src="./img/ourClientes5.svg" alt="cliente 5">
-                <img src="./img/ourClientes6.svg" alt="cliente 6">
-                <img src="./img/ourClientes7.svg" alt="cliente 7">
-            </div>
-        </section>
-        <section>
-            <div>
-                <h2>Manage your entire community in a single system</h2>
-                <p>Who is Nextcent suitable for?</p>  
-            </div>
-            <div>
-                <article>
-                    <img src="./img/membership.svg" alt="">
-                    <h3>Membership Organizations</h3>
-                    <p>Our membership management software provides full automation of membership renewals and payments</p>
-                </article>
-                <article>
-                    <img src="./img/national.svg" alt="">
-                    <h3>National Associations</h3>
-                    <p>Our membership management software provides full automation of membership renewals and payments</p>
-                </article>
-                <article>
-                    <img src="./img/clubs.svg" alt="">
-                    <h3>Clubs And Groups</h3>
-                    <p>Our membership management software provides full automation of membership renewals and payments</p>
-                </article>
-            </div>
-        </section>
-        <section>
-            <div>
-                <img src="./img/rafiki.svg" alt="Personas iniciando seccion en su perfil">
-            </div>
-            <div>
-                <h2>The unseen of spending three years at Pixelgrade</h2>
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet justo ipsum. Sed accumsan quam vitae est varius fringilla. Pellentesque placerat vestibulum lorem sed porta. Nullam mattis tristique iaculis. Nullam pulvinar sit amet risus pretium auctor. Etiam quis massa pulvinar, aliquam quam vitae, tempus sem. Donec elementum pulvinar odio.</p>
-                <button>Learn More</button>
-            </div>
-        </section>
-        <section>
-            <div>
-                <h2>Helping a local<span>business reinvent itself</span></h2>
-                <p>We reached here with our hard work and dedication</p>
-            </div>
-            <div>
+        <section class="bg-silver py-16 lg:py-24">
+            <div class="max-w-7xl mx-auto px-6 flex flex-col lg:flex-row items-center justify-between gap-26">
                 <div>
-                    <img src="./img/helping1.svg" alt="">
-                    <div>
-                        <h3>2,245,341</h3>
-                        <p>Members</p>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-semibold mt-0 mb-4">Lessons and insights <span class="text-primary block">from 8 years</span></h1>
+                    <p class="text-base text-gray mb-8">Where to grow your business as a photographer: site or social media?</p>
+                    <a href="#" class="bg-primary text-white font-medium px-8 py-3.5 rounded-md inline-block hover:bg-secondary transition-colors">Register</a>
+                </div>
+                <div>
+                    <img src="./img/Hero.svg" class="shrink-0" alt="Persona analizando datos en su computador">
+                </div>
+            </div>
+        </section>
+        <section class="py-12">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl lg:text-4xl font-semibold text-d-grey mb-2">Our Clients</h2>
+                    <p class="text-grey text-base">We have been working with some Fortune 500+ clients</p>  
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-8">
+                    <img src="./img/ourClientes1.svg" alt="cliente 1">
+                    <img src="./img/ourClientes2.svg" alt="cliente 2">
+                    <img src="./img/ourClientes3.svg" alt="cliente 3">
+                    <img src="./img/ourClientes4.svg" alt="cliente 4">
+                    <img src="./img/ourClientes5.svg" alt="cliente 5">
+                    <img src="./img/ourClientes6.svg" alt="cliente 6">
+                    <img src="./img/ourClientes7.svg" alt="cliente 7">
+                </div>
+            </div>
+        </section>
+        <section class="py-12">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center max-w-xl mx-auto mb-8">
+                    <h2 class="text-3xl lg:text-4xl font-semibold text-d-grey mb-2 ">Manage your entire community in a single system</h2>
+                    <p class="text-grey text-base">Who is Nextcent suitable for?</p>  
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 justify-items-center">
+                    <article class="flex flex-col items-center p-8 rounded-lg bg-white shadow-sm text-center max-w-xs">
+                        <img src="./img/membership.svg" class="w-16 h-16 mb-4" alt="">
+                        <h3 class="text-2xl font-semibold text-d-grey mb-2 max-w-[200px]" >Membership Organizations</h3>
+                        <p class="text-grey text-sm" >Our membership management software provides full automation of membership renewals and payments</p>
+                    </article>
+                    <article class="flex flex-col items-center p-8 rounded-lg bg-white shadow-sm text-center max-w-xs">
+                        <img src="./img/national.svg" class="w-16 h-16 mb-4" alt="">
+                        <h3 class="text-2xl font-semibold text-d-grey mb-2 max-w-[200px]">National Associations</h3>
+                        <p class="text-grey text-sm">Our membership management software provides full automation of membership renewals and payments</p>
+                    </article>
+                    <article class="flex flex-col items-center p-8 rounded-lg bg-white shadow-sm text-center max-w-xs">
+                        <img src="./img/clubs.svg" class="w-16 h-16 mb-4" alt="">
+                        <h3 class="text-2xl font-semibold text-d-grey mb-2 max-w-[200px]">Clubs And Groups</h3>
+                        <p class="text-grey text-sm">Our membership management software provides full automation of membership renewals and payments</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="py-16">
+            <div class="max-w-7xl mx-auto py-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center px-6">
+                <div class="flex justify-center lg:justify-end">
+                    <img src="./img/rafiki.svg" alt="Personas iniciando seccion en su perfil">
+                </div>
+                <div>
+                    <h2 class="text-3xl lg:text-4xl font-semibold text-d-grey mb-4">The unseen of spending three years at Pixelgrade</h2>
+                    <p class="text-grey text-sm leading-relaxed mb-8">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet justo ipsum. Sed accumsan quam vitae est varius fringilla. Pellentesque placerat vestibulum lorem sed porta. Nullam mattis tristique iaculis. Nullam pulvinar sit amet risus pretium auctor. Etiam quis massa pulvinar, aliquam quam vitae, tempus sem. Donec elementum pulvinar odio.</p>
+                    <a href="#" class="bg-primary text-white font-medium px-8 py-3.5 rounded-md inline-block hover:bg-secondary transition-colors">Learn More</a>
+                </div>
+            </div>
+        </section>
+        <section class="bg-silver py-16">
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl lg:text-4xl font-semibold text-d-grey mb-4">Helping a local<span class="text-primary block">business reinvent itself</span></h2>
+                    <p class="text-grey text-sm leading-relaxed">We reached here with our hard work and dedication</p>
+                </div>
+                <div class="grid grid-cols-2 gap-8">
+                    <div class="flex items-center gap-4">
+                        <img src="./img/helping1.svg" alt="">
+                        <div>
+                            <h3 class="text-2xl font-bold text-d-grey">2,245,341</h3>
+                            <p class="text-grey text-sm">Members</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <img src="./img/helping2.svg" alt="">
+                        <div>
+                            <h3 class="text-2xl font-bold text-d-grey">46,328</h3>
+                            <p class="text-grey text-sm">Clubs</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <img src="./img/helping3.svg" alt="">
+                        <div>
+                            <h3 class="text-2xl font-bold text-d-grey">828,867</h3>
+                            <p class="text-grey text-sm">Event Booking</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4" >
+                        <img src="./img/helping4.svg" alt="">
+                        <div>
+                            <h3 class="text-2xl font-bold text-d-grey">1,926,436</h3>
+                            <p class="text-grey text-sm">payments</p>
+                        </div>
                     </div>
                 </div>
-                <div>
-                    <img src="./img/helping2.svg" alt="">
-                    <div>
-                        <h3>46,328</h3>
-                        <p>Clubs</p>
-                    </div>
+            </div>
+        </section>
+        <section class="py-16">
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="flex justify-center lg:justify-end">
+                    <img src="./img/pana.svg" alt="Persona iniciando seccion en su perfil">
                 </div>
                 <div>
-                    <img src="./img/helping3.svg" alt="">
-                    <div>
-                        <h3>828,867</h3>
-                        <p>Event Booking</p>
-                    </div>
+                    <h2 class="text-3xl lg:text-4xl font-semibold text-d-grey mb-4">How to design your site footer like we did</h2>
+                    <p class="text-grey text-sm leading-relaxed mb-8" >Donec a eros justo. Fusce egestas tristique ultrices. Nam tempor, augue nec tincidunt molestie, massa nunc varius arcu, at scelerisque elit erat a magna. Donec quis erat at libero ultrices mollis. In hac habitasse platea dictumst. Vivamus vehicula leo dui, at porta nisi facPilisis finibus. In euismod augue vitae nisi ultricies, non aliquet urna tincidunt. Integer in nisi eget nulla commodo faucibus efficitur quis massa. Praesent felis est, finibus et nisi ac, hendrerit venenatis libero. Donec consectetur faucibus ipsum id gravida.</p>
+                    <a href="#" class="bg-primary text-white font-medium px-8 py-3.5 rounded-md inline-block hover:bg-secondary transition-colors">Learn More</a>
                 </div>
-                <div>
-                    <img src="./img/helping4.svg" alt="">
-                    <div>
-                        <h3>1,926,436</h3>
-                        <p>payments</p>
+            </div>
+        </section>
+        <section class="bg-silver py-16">
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
+                <div class="flex justify-center lg:justify-end">
+                    <img src="./img/image 9.png" class="w-full max-w-sm mx-auto rounded-lg " alt="Logotipo de Tesla">
+                </div>
+                <div class="lg:col-span-2">
+                    <p class="text-grey text-base leading-relaxed mb-4">Maecenas dignissim justo eget nulla rutrum molestie. Maecenas lobortis sem dui, vel rutrum risus tincidunt ullamcorper. Proin eu enim metus. Vivamus sed libero ornare, tristique quam in, gravida enim. Nullam ut molestie arcu, at hendrerit elit. Morbi laoreet elit at ligula molestie, nec molestie mi blandit. Suspendisse cursus tellus sed augue ultrices, quis tristique nulla sodales. Suspendisse eget lorem eu turpis vestibulum pretium. Suspendisse potenti. Quisque malesuada enim sapien, vitae placerat ante feugiat eget. Quisque vulputate odio neque, eget efficitur libero condimentum id. Curabitur id nibh id sem dignissim finibus ac sit amet magna.</p>
+                    <p class="text-primary text-xl font-semibold mb-1">Tim Smith</p>
+                    <p class="text-sm text-grey mb-6">British Dragon Boat Racing Association</p>
+                    <div class="flex flex-col sm:flex-row items-center gap-4 mt-4">
+                        <span class="flex flex-wrap items-center justify-between gap-4">
+                            <img src="./img/ourClientes1.svg" alt="cliente 1">
+                            <img src="./img/ourClientes2.svg" alt="cliente 2">
+                            <img src="./img/ourClientes3.svg" alt="cliente 3">
+                            <img src="./img/ourClientes4.svg" alt="cliente 4">
+                            <img src="./img/ourClientes5.svg" alt="cliente 5">
+                            <img src="./img/ourClientes6.svg" alt="cliente 6">
+                        </span>
+                        <a href="#" class="text-primary font-semibold hover:underline">Meet all customers -> </a>
                     </div>
                 </div>
             </div>
         </section>
-        <section>
-            <div>
-                <img src="./img/pana.svg" alt="Persona iniciando seccion en su perfil">
-            </div>
-            <div>
-                <h2>How to design your site footer like we did</h2>
-                <p>Donec a eros justo. Fusce egestas tristique ultrices. Nam tempor, augue nec tincidunt molestie, massa nunc varius arcu, at scelerisque elit erat a magna. Donec quis erat at libero ultrices mollis. In hac habitasse platea dictumst. Vivamus vehicula leo dui, at porta nisi facilisis finibus. In euismod augue vitae nisi ultricies, non aliquet urna tincidunt. Integer in nisi eget nulla commodo faucibus efficitur quis massa. Praesent felis est, finibus et nisi ac, hendrerit venenatis libero. Donec consectetur faucibus ipsum id gravida.</p>
-                <button>Learn More</button>
-            </div>
-        </section>
-        <section>
-            <div>
-                <img src="./img/image 9.png" alt="Estuche">
-            </div>
-            <div>
-                <p>Maecenas dignissim justo eget nulla rutrum molestie. Maecenas lobortis sem dui, vel rutrum risus tincidunt ullamcorper. Proin eu enim metus. Vivamus sed libero ornare, tristique quam in, gravida enim. Nullam ut molestie arcu, at hendrerit elit. Morbi laoreet elit at ligula molestie, nec molestie mi blandit. Suspendisse cursus tellus sed augue ultrices, quis tristique nulla sodales. Suspendisse eget lorem eu turpis vestibulum pretium. Suspendisse potenti. Quisque malesuada enim sapien, vitae placerat ante feugiat eget. Quisque vulputate odio neque, eget efficitur libero condimentum id. Curabitur id nibh id sem dignissim finibus ac sit amet magna.</p>
-                <p>Tim Smith</p>
-                <p>British Dragon Boat Racing Association</p>
-                <div>
-                    <span>
-                        <img src="./img/ourClientes1.svg" alt="cliente 1">
-                        <img src="./img/ourClientes2.svg" alt="cliente 2">
-                        <img src="./img/ourClientes3.svg" alt="cliente 3">
-                        <img src="./img/ourClientes4.svg" alt="cliente 4">
-                        <img src="./img/ourClientes5.svg" alt="cliente 5">
-                        <img src="./img/ourClientes6.svg" alt="cliente 6">
-                    </span>
-                    <span>Meet all customers -> </span>
+        <section class="py-16">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <h2 class="text-3xl lg:text-4xl font-semibold text-d-grey mb-2">Caring is the new marketing</h2>
+                    <p class="text-grey text-base">The Nexcent blog is the best place to read about the latest membership   insights, trends and more. See who's joining the community, read about how our community are increasing their membership income and lot's more.​</p>  
                 </div>
-            </div>
-        </section>
-        <section>
-            <div>
-                <h2>Caring is the new marketing</h2>
-                <p>The Nexcent blog is the best place to read about the latest membership insights, trends and more. See who's joining the community, read about how our community are increasing their membership income and lot's more.​</p>  
-            </div>
-            <div>
-                <article>
-                    <img src="./img/image 18.png" alt="persona sentada en el computador">
-                    <p>Creating Streamlined Safeguarding Processes with OneRen</p>
-                    <a>Readmore</a>
-                </article>
-                <article>
-                    <img src="./img/image 19.png" alt="persona sentada en el computador">
-                    <p>What are your safeguarding responsibilities and how can you manage them?</p>
-                    <a>Readmore</a>
-                </article>
-                <article>
-                    <img src="./img/image 20.png" alt="persona sentada en el computador">
-                    <p>Revamping the Membership Model with Triathlon Australia</p>
-                    <a>Readmore</a>
-                </article>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <article class="relative flex flex-col">
+                        <img src="./img/image 18.png" class="w-full h-64 object-cover rounded-lg" alt="persona sentada en el computador">
+                        <div class="relative z-10 -mt-16 mx-6 bg-silver p-6 rounded-lg shadow-md text-center flex-1 flex flex-col justify-between">
+                            <p class="text-grey text-base">Creating Streamlined Safeguarding Processes with OneRen</p>
+                            <a href="#" class="text-primary font-semibold hover:underline">Read more -></a>
+                        </div>
+                    </article>
+                    <article class="relative flex flex-col">
+                        <img src="./img/image 19.png" class="w-full h-64 object-cover rounded-lg" alt="persona sentada en el computador">
+                        <div class="relative z-10 -mt-16 mx-6 bg-silver p-6 rounded-lg shadow-md text-center flex-1 flex flex-col justify-between">
+                            <p class="text-grey text-base">What are your safeguarding responsibilities and how can you manage them?</p>
+                            <a href="#" class="text-primary font-semibold hover:underline">Read more -></a>
+                        </div>
+                    </article>
+                    <article class="relative flex flex-col">
+                        <img src="./img/image 20.png" class="w-full h-64 object-cover rounded-lg" alt="persona sentada en el computador">
+                        <div class="relative z-10 -mt-16 mx-6 bg-silver p-6 rounded-lg shadow-md text-center flex-1 flex flex-col justify-between">
+                            <p class="text-grey text-base">Revamping the Membership Model with Triathlon Australia</p>
+                            <a href="#" class="text-primary font-semibold hover:underline">Read more -></a>
+                        </div>
+                    </article>
+                </div>
             </div>
         </section>
     </main>
     <footer>
-        <section>
-            <h2>Pellentesque suscipit fringilla libero eu.</h2>
-            <button>Get a Demo</button>
+        <section class="bg-silver  py-12">
+            <div class="max-w-3xl mx-auto px-6 text-center">
+                <h2 class="text-3xl sm:text-5xl font-semibold text-d-grey mb-8">Pellentesque suscipit fringilla libero eu.</h2>
+                <a href="#" class="bg-primary text-white font-medium px-8 py-3.5 rounded-md inline-block hover:bg-secondary transition-colors">Get a Demo</a>
+            </div>
         </section>
-        <section>
-            <div>
-                <img src="./img/Logo.svg" alt="">
-                <p>Copyright Nexcent ltd.</p>
-                <p>All rigths reserved</p>
+        <section class="bg-secondary py-12 text-white">
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="flex flex-col justify-between">
+                    <img src="./img/Logoblanco.svg" class="h-8 w-auto" alt="Logo Nexcent">
+                    <p class="text-sm text-silver/80 my-1">Copyright&copy; 2020 Nexcent ltd. </p>
+                    <p class="text-sm text-silver/80 my-1">All rights reserved</p>
+                    <div class="flex items-center gap-4 mt-4">
+                        <a href="#"><img src="./img/instagram.svg" alt="Instagram"></a>
+                        <a href="#"><img src="./img/Path.svg" alt="path"></a>
+                        <a href="#"><img src="./img/twiter.svg" alt="twiter"></a>
+                        <a href="#"><img src="./img/youtube.svg" alt="Youtube"></a>
+                    </div>
+                </div>
                 <div>
-                    <img src="./img/instagram.svg" alt="Instagram">
-                    <img src="./img/Path.svg" alt="path">
-                    <img src="./img/twiter.svg" alt="twiter">
-                    <img src="./img/youtube.svg" alt="Youtube">
+                    <h3 class="text-xl font-semibold text-white mb-6">Company</h3>
+                    <ul class="text-sm text-silver/80 my-3">
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact us</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Testimonials</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold text-white mb-6">Support</h3>
+                    <ul class="text-sm text-silver/80 my-3">
+                        <li><a href="#">Help center</a></li>
+                        <li><a href="#">Terms of service</a></li>
+                        <li><a href="#">Legal</a></li>
+                        <li><a href="#">Privacy policy</a></li>
+                        <li><a href="#">Status</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold text-white mb-6">Stay up to date</h3>
+                    <form action="" method="post">
+                        <label for="email" class="sr-only">Correo electrónico</label> 
+                        <div class="relative max-w-xs">
+                            <input type="email" id="email" name="email" placeholder="Your email address" class="w-full bg-white/20 text-white placeholder:text-gray-300 text-sm rounded-lg py-2.5 pl-4 pr-10 focus:outline-none focus:ring-2 focus:ring-primary">
+                            <button type="submit" class="absolute right-3 top-1/2 -translate-y-1/2 text-white hover:text-primary transition-colors cursor-pointer"><img src="./img/send.svg" alt="enviar" class="w-5 h-5" ></button>
+                        </div>
+                    </form>
                 </div>
             </div>
-            <div>
-
-            </div>
-            <div>
-
-            </div>
-            <div>
-
-            </div>
-
         </section>
     </footer>
 </body>
